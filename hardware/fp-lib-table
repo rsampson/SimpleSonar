@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "china_modules") (type "KiCad") (uri "${KIPRJMOD}/china_modules.pretty") (options "") (descr ""))
+)
