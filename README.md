@@ -25,6 +25,9 @@ visualizing ping data over air.
   - [run_pipeline.py](pc/run_pipeline.py) runs the above end-to-end:
     `receive.py` (stop with `Ctrl+C`), then `plot_echogram.py`, then
     `plot_matched_filter.py`, each starting once the previous one exits.
+- **[hardware/](hardware/)** — KiCad designs. The `sonar_amp` board uses the
+  `ESP32_mini` footprint, which isn't included in this repo; get it from
+  <https://github.com/r0oland/ESP32_mini_KiCad_Library/tree/master>.
 
 See [firmware/README](#firmware) and [pc/README](#pc) below for details on
 each half.
