@@ -149,3 +149,11 @@ Hardware tests run on the test laptop; most development happens on the office PC
 - **After a test session (laptop):** add a dated entry at the top of `bench/TEST_LOG.md` (hardware state, captures and their paths, results, decisions, open items), update its open-items list, then commit and push to master. Move durable findings into `bench/NOTES.md` or this file.
 - **At the start of a session (either machine):** the `SessionStart` hook in `.claude/settings.json` runs `git pull --ff-only` and prints the newest log entries. If it reports a failed pull, pull manually before relying on the log.
 - Raw captures (`bench/profiles/*/raw/`) are gitignored and stay on the laptop. Commit plots, `profile.json` and the analysis scripts so results can be reproduced and reviewed elsewhere.
+
+## Tools
+
+### KiCad / Konnect MCP
+
+- If Konnect tools are listed but not callable, tell me immediately. Suggest restarting Claude Code with the preload wrapper rather than retrying silently.
+- Do not edit .kicad_sch or .kicad_pcb files directly without asking first.
+- If a Konnect call times out, retry the tool once before falling back to reading files.
